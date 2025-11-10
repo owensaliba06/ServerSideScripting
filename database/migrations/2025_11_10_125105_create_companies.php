@@ -13,10 +13,10 @@ return new class extends Migration
     {
         Schema::create('companies', function (Blueprint $table) {
             $table->id();
-            $table->('name');
-            $table->('address')->nullable();
-            $table->('website')->nullable();
-            $table->('email');
+            $table->string('name');
+            $table->string('address')->nullable();
+            $table->string('website')->nullable();
+            $table->string('email');
             $table->timestamps();
         });
     }
